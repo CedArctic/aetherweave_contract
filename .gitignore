@@ -1,3 +1,16 @@
 hardhat/
 .vscode/
-
+__pycache__/
+*.pyc
+.venv
+node_modules/
+package-lock.json
+.json
+.build
+.output
+proofs/keys/
+proofs/solidity/
+output
+trusted-setup/
+contracts/Verifier.sol
+.mypy_cache/
